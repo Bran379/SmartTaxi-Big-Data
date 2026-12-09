@@ -1,0 +1,8 @@
+{
+    "modelo": "gbt",
+    "criterio": "Menor MAE en validacion",
+    "mae_validacion": 3.8234,
+    "rmse_validacion": 6.184,
+    "r2_validacion": 0.6992,
+    "registros_validacion": 70370
+}

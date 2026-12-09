@@ -1,0 +1,6 @@
+periodo,motivo,registros,pasajeros_desconocidos,distancias_atipicas,importes_atipicos
+2025-02,Duracion mayor a 180 minutos,1301,23,45,12
+2025-02,Duracion menor a 1 minuto,40241,3186,24214,6000
+2025-02,Fecha fuera del periodo,31,0,0,0
+2025-02,Valido,3512797,824407,75311,48578
+2025-02,Zona desconocida,23173,1072,373,589

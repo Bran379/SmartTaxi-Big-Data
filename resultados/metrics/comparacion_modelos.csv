@@ -1,0 +1,6 @@
+modelo,registros_entrenamiento,registros_validacion,mae,rmse,r2,tiempo_entrenamiento_s,tiempo_validacion_s,mejora_vs_global_pct,mejora_vs_ruta_pct
+gbt,139368,70370,3.8234,6.184,0.6992,13.34,1.15,50.98,14.38
+random_forest,139368,70370,3.986,6.3584,0.682,6.66,0.69,48.9,10.74
+lineal,139368,70370,4.1715,6.6796,0.6491,4.08,0.76,46.52,6.58
+Promedio_por_ruta,609035,70370,4.4655,7.835,0.5171,0.0,0.47,42.75,0.0
+Promedio_global,609035,70370,7.8002,11.2775,-0.0004,0.0,0.95,0.0,-74.68

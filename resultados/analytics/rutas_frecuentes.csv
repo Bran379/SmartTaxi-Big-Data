@@ -1,0 +1,21 @@
+origen_id,destino_id,zona_origen,zona_destino,viajes,duracion_promedio,distancia_promedio_km,importe_promedio_usd
+237,236,Upper East Side South,Upper East Side North,71284,7.04,1.68,15.43
+236,237,Upper East Side North,Upper East Side South,62041,7.74,1.65,15.66
+236,236,Upper East Side North,Upper East Side North,48634,4.85,1.0,13.0
+237,237,Upper East Side South,Upper East Side South,47023,5.41,1.04,13.66
+161,237,Midtown Center,Upper East Side South,33381,9.13,1.7,17.81
+237,161,Upper East Side South,Midtown Center,29621,9.69,1.68,17.69
+161,236,Midtown Center,Upper East Side North,28624,13.03,3.09,22.35
+239,238,Upper West Side South,Upper West Side North,27730,5.18,1.35,13.64
+142,239,Lincoln Square East,Upper West Side South,26680,6.09,1.57,14.88
+239,142,Upper West Side South,Lincoln Square East,25890,5.93,1.39,14.23
+141,236,Lenox Hill West,Upper East Side North,24988,7.56,1.72,15.25
+186,230,Penn Station/Madison Sq West,Times Sq/Theatre District,24870,12.45,1.68,19.56
+237,162,Upper East Side South,Midtown East,23919,8.04,1.57,16.46
+236,161,Upper East Side North,Midtown Center,23625,14.08,3.07,22.09
+236,141,Upper East Side North,Lenox Hill West,23442,8.49,1.78,16.11
+238,239,Upper West Side North,Upper West Side South,22982,5.18,1.29,13.41
+237,141,Upper East Side South,Lenox Hill West,22555,6.23,1.21,14.3
+236,239,Upper East Side North,Upper West Side South,21716,8.82,2.3,17.24
+186,161,Penn Station/Madison Sq West,Midtown Center,21153,12.99,2.01,20.32
+263,236,Yorkville West,Upper East Side North,21093,5.35,1.1,13.15

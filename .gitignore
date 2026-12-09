@@ -1,0 +1,43 @@
+# Entornos virtuales
+.venv/
+.venv-ui/
+venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Datos de gran volumen
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+
+# Archivos temporales
+tmp/
+temp/
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Configuracion privada
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Registros locales de ejecucion
+logs/

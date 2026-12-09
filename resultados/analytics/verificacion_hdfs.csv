@@ -1,0 +1,4 @@
+archivo,registros_originales,registros_hdfs,coincide
+yellow_tripdata_2025-01.parquet,3475226,3475226,True
+yellow_tripdata_2025-02.parquet,3577543,3577543,True
+yellow_tripdata_2025-03.parquet,4145257,4145257,True

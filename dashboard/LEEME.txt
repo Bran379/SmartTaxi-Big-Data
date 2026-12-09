@@ -1,0 +1,6 @@
+SmartTaxi - Etapa 11
+Copiar dashboard/ y .streamlit/ a la raiz de Proyecto_Big_Data.
+No sustituye scripts existentes ni contiene datos o modelos ficticios.
+Ejecutar dashboard/predictor.py --verificar con el Python de Spark antes de iniciar la interfaz.
+La interfaz utiliza un entorno separado con Streamlit; el predictor usa el Python de Spark existente.
+Si la verificacion falla, no usar el predictor hasta revisar la diferencia.

@@ -1,0 +1,2 @@
+modelo,registros_entrenamiento,registros_validacion,mae,rmse,r2,tiempo_entrenamiento_s,tiempo_validacion_s
+lineal,139368,70370,4.1715,6.6796,0.6491,4.08,0.76

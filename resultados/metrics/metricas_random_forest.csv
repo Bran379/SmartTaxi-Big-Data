@@ -1,0 +1,2 @@
+modelo,registros_entrenamiento,registros_validacion,mae,rmse,r2,tiempo_entrenamiento_s,tiempo_validacion_s
+random_forest,139368,70370,3.986,6.3584,0.682,6.66,0.69

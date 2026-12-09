@@ -1,0 +1,2 @@
+modelo,registros_entrenamiento,registros_validacion,mae,rmse,r2,tiempo_entrenamiento_s,tiempo_validacion_s
+gbt,139368,70370,3.8234,6.184,0.6992,13.34,1.15

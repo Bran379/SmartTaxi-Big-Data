@@ -1,0 +1,4 @@
+nucleos,registros,tiempo_promedio_s,tiempo_mediano_s,tiempo_minimo_s,tiempo_maximo_s,desviacion_s,speedup,eficiencia_pct,registros_por_segundo
+1,10972338,5.5343,5.3861,5.3183,5.8984,0.3172,1.0,100.0,2037158.2407
+2,10972338,3.283,3.1659,3.0568,3.6264,0.3023,1.7013,85.0643,3465787.9276
+4,10972338,2.7261,2.616,2.4995,3.0627,0.2973,2.0589,51.4727,4194318.8073

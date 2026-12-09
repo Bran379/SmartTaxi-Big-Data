@@ -1,0 +1,21 @@
+origen_id,zona_origen,borough_origen,viajes,duracion_promedio
+161,Midtown Center,Manhattan,506793,14.04
+237,Upper East Side South,Manhattan,485767,11.28
+236,Upper East Side North,Manhattan,450921,11.69
+132,JFK Airport,Queens,401116,39.86
+230,Times Sq/Theatre District,Manhattan,370888,15.06
+186,Penn Station/Madison Sq West,Manhattan,360657,14.74
+162,Midtown East,Manhattan,355727,13.5
+142,Lincoln Square East,Manhattan,328040,12.18
+234,Union Sq,Manhattan,309225,12.66
+170,Murray Hill,Manhattan,299330,13.13
+163,Midtown North,Manhattan,292916,13.89
+239,Upper West Side South,Manhattan,291572,12.0
+68,East Chelsea,Manhattan,290691,14.65
+79,East Village,Manhattan,285156,12.56
+138,LaGuardia Airport,Queens,273847,27.37
+48,Clinton East,Manhattan,267285,12.66
+249,West Village,Manhattan,259654,12.8
+141,Lenox Hill West,Manhattan,245770,11.37
+164,Midtown South,Manhattan,241296,13.26
+140,Lenox Hill East,Manhattan,220794,13.46

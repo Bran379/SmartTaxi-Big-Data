@@ -1,0 +1,4 @@
+archivo,registros,columnas,tamano_mib
+yellow_tripdata_2025-01.parquet,3475226,20,56.42
+yellow_tripdata_2025-02.parquet,3577543,20,57.55
+yellow_tripdata_2025-03.parquet,4145257,20,66.72
